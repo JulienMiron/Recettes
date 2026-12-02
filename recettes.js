@@ -5059,5 +5059,189 @@ window.RECETTES = [
       "Les boules de pâte se congèlent très bien : les cuire directement congelées, en ajoutant 2 minutes.",
       "Se gardent 5 jours dans un contenant hermétique."
     ]
+  },
+  {
+    "id": "tofu-soba-sauce-arachide-gingembre",
+    "titre": "Tofu croustillant et nouilles soba, sauce arachide-gingembre",
+    "description": "Tofu doré, nouilles soba et légumes sautés (brocoli, carottes, poivron, oignon, portobello) enrobés d'une sauce crémeuse à l'arachide, à l'érable et au gingembre.",
+    "categorie": "Plats principaux",
+    "etiquettes": [
+      "Tofu",
+      "Végétarien",
+      "Nouilles",
+      "Lunchs"
+    ],
+    "portions": 4,
+    "unitePortion": "portions",
+    "tempsActif": "35 min",
+    "tempsTotal": "≈ 45 min",
+    "ajoutee": "2026-12-02",
+    "ingredients": [
+      {
+        "nom": "tofu extra-ferme",
+        "quantite": 450,
+        "unite": "g"
+      },
+      {
+        "nom": "fécule de maïs",
+        "quantite": 16,
+        "unite": "g",
+        "equivalent": "2 c. à soupe"
+      },
+      {
+        "nom": "huile neutre, pour le tofu",
+        "quantite": 30,
+        "unite": "ml",
+        "equivalent": "2 c. à soupe"
+      },
+      {
+        "nom": "nouilles soba",
+        "quantite": 250,
+        "unite": "g"
+      },
+      {
+        "nom": "brocoli en petits bouquets",
+        "quantite": 300,
+        "unite": "g",
+        "equivalent": "1 tête"
+      },
+      {
+        "nom": "carottes en fines rondelles en biais",
+        "quantite": 2,
+        "unite": ""
+      },
+      {
+        "nom": "oignon émincé",
+        "quantite": 1,
+        "unite": ""
+      },
+      {
+        "nom": "poivron rouge en lanières",
+        "quantite": 1,
+        "unite": ""
+      },
+      {
+        "nom": "champignons portobello en lanières",
+        "quantite": 2,
+        "unite": "",
+        "note": "environ 200 g"
+      },
+      {
+        "nom": "huile neutre, pour les légumes",
+        "quantite": 15,
+        "unite": "ml",
+        "equivalent": "1 c. à soupe"
+      },
+      {
+        "nom": "beurre d'arachide naturel",
+        "quantite": 60,
+        "unite": "g",
+        "equivalent": "¼ tasse"
+      },
+      {
+        "nom": "sauce soya",
+        "quantite": 60,
+        "unite": "ml",
+        "equivalent": "¼ tasse"
+      },
+      {
+        "nom": "vinaigre de riz",
+        "quantite": 30,
+        "unite": "ml",
+        "equivalent": "2 c. à soupe"
+      },
+      {
+        "nom": "sirop d'érable",
+        "quantite": 30,
+        "unite": "ml",
+        "equivalent": "2 c. à soupe"
+      },
+      {
+        "nom": "huile de sésame grillé",
+        "quantite": 15,
+        "unite": "ml",
+        "equivalent": "1 c. à soupe"
+      },
+      {
+        "nom": "gingembre frais râpé",
+        "quantite": 15,
+        "unite": "ml",
+        "equivalent": "1 c. à soupe"
+      },
+      {
+        "nom": "gousses d'ail râpées",
+        "quantite": 2,
+        "unite": ""
+      },
+      {
+        "nom": "sriracha ou sambal oelek",
+        "quantite": 5,
+        "unite": "ml",
+        "equivalent": "1 c. à thé"
+      },
+      {
+        "nom": "eau chaude",
+        "quantite": 60,
+        "unite": "ml",
+        "equivalent": "¼ tasse"
+      },
+      {
+        "nom": "oignons verts émincés",
+        "quantite": 2,
+        "unite": ""
+      },
+      {
+        "nom": "graines de sésame",
+        "quantite": 9,
+        "unite": "g",
+        "equivalent": "1 c. à soupe"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Presser le tofu",
+        "texte": "Envelopper le tofu dans un linge propre et le presser sous une poêle lourde 15 minutes pour retirer l'eau.",
+        "minuterie": 900
+      },
+      {
+        "titre": "Faire la sauce",
+        "texte": "Pendant ce temps, fouetter le beurre d'arachide, la sauce soya, le vinaigre de riz, le sirop d'érable, l'huile de sésame, le gingembre, l'ail, la sriracha et l'eau chaude jusqu'à ce que la sauce soit lisse."
+      },
+      {
+        "titre": "Cuire les soba",
+        "texte": "Cuire les nouilles soba dans une grande casserole d'eau bouillante selon l'emballage (4 à 5 minutes). Égoutter et rincer à l'eau froide pour enlever l'amidon.",
+        "minuterie": 270
+      },
+      {
+        "titre": "Dorer le tofu",
+        "texte": "Couper le tofu en cubes de 2 cm et les enrober de fécule. Chauffer 2 c. à soupe d'huile dans une grande poêle à feu moyen-vif et dorer le tofu 10 à 12 minutes en le retournant, jusqu'à ce qu'il soit croustillant. Réserver.",
+        "minuterie": 660
+      },
+      {
+        "titre": "Brocoli et carottes",
+        "texte": "Dans la même poêle, chauffer 1 c. à soupe d'huile, ajouter le brocoli et les carottes avec 30 ml (2 c. à soupe) d'eau, couvrir et cuire 3 minutes à la vapeur.",
+        "minuterie": 180
+      },
+      {
+        "titre": "Autres légumes",
+        "texte": "Découvrir, ajouter l'oignon, le poivron et les portobellos et faire sauter 4 à 5 minutes à feu vif, jusqu'à ce que les légumes soient tendres mais encore croquants.",
+        "minuterie": 270
+      },
+      {
+        "titre": "Assembler",
+        "texte": "Ajouter les soba et la sauce, mélanger 1 à 2 minutes pour bien enrober, puis remettre le tofu et mélanger délicatement.",
+        "minuterie": 90
+      },
+      {
+        "titre": "Servir",
+        "texte": "Garnir d'oignons verts et de graines de sésame."
+      }
+    ],
+    "astuces": [
+      "Tofu au air fryer (plus croustillant, moins d'huile) : enrobé de fécule et de 1 c. à soupe d'huile, 200 °C (400 °F) pendant 12 à 15 minutes en secouant à mi-cuisson.",
+      "Si la sauce épaissit trop en refroidissant, la détendre avec un peu d'eau chaude.",
+      "Des arachides hachées et un quartier de lime au service sont un bon ajout.",
+      "Se garde 3 jours au frigo pour les lunchs."
+    ]
   }
 ];
