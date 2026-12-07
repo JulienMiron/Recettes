@@ -5243,5 +5243,128 @@ window.RECETTES = [
       "Des arachides hachées et un quartier de lime au service sont un bon ajout.",
       "Se garde 3 jours au frigo pour les lunchs."
     ]
+  },
+  {
+    "id": "poulet-alfredo-ail-parmesan",
+    "titre": "Pâtes Alfredo au poulet, à l'ail et au parmesan",
+    "description": "Pâtes Alfredo crémeuses tout-en-un : poulet saisi, champignons, vin blanc et parmesan, les pâtes cuisant directement dans la sauce.",
+    "categorie": "Plats principaux",
+    "etiquettes": [
+      "Poulet",
+      "Pâtes",
+      "Une seule casserole",
+      "Rapide"
+    ],
+    "portions": 4,
+    "unitePortion": "portions",
+    "tempsActif": "25 min",
+    "tempsTotal": "≈ 30 min",
+    "ajoutee": "2026-12-06",
+    "source": "https://cafedelites.com/creamy-garlic-parmesan-chicken-alfredo/",
+    "image": "https://cafedelites.com/wp-content/uploads/2018/03/Garlic-Parmesan-Chicken-Alfredo-5.jpg",
+    "ingredients": [
+      {
+        "nom": "hauts de cuisse ou poitrines de poulet désossés, sans peau",
+        "quantite": 450,
+        "unite": "g",
+        "equivalent": "1 lb"
+      },
+      {
+        "nom": "sel et poivre",
+        "note": "au goût"
+      },
+      {
+        "nom": "huile d'olive, divisée",
+        "quantite": 30,
+        "unite": "ml",
+        "equivalent": "2 c. à soupe"
+      },
+      {
+        "nom": "oignon en dés",
+        "quantite": 1,
+        "unite": ""
+      },
+      {
+        "nom": "gousses d'ail hachées",
+        "quantite": 4,
+        "unite": ""
+      },
+      {
+        "nom": "vin blanc sec",
+        "quantite": 125,
+        "unite": "ml",
+        "equivalent": "½ tasse",
+        "note": "facultatif"
+      },
+      {
+        "nom": "champignons bruns tranchés",
+        "quantite": 225,
+        "unite": "g",
+        "equivalent": "8 oz"
+      },
+      {
+        "nom": "bouillon de poulet",
+        "quantite": 500,
+        "unite": "ml",
+        "equivalent": "2 tasses"
+      },
+      {
+        "nom": "crème à cuisson 35 %, divisée",
+        "quantite": 375,
+        "unite": "ml",
+        "equivalent": "1 ½ tasse",
+        "note": "ou crème 15 % ou lait évaporé"
+      },
+      {
+        "nom": "pâtes sèches (penne ou fettuccine)",
+        "quantite": 225,
+        "unite": "g",
+        "equivalent": "8 oz"
+      },
+      {
+        "nom": "parmesan fraîchement râpé",
+        "quantite": 120,
+        "unite": "g",
+        "equivalent": "1 ½ tasse"
+      },
+      {
+        "nom": "persil frais haché, pour garnir"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Saisir le poulet",
+        "texte": "Saler et poivrer le poulet. Chauffer 1 c. à soupe d'huile dans une grande casserole ou sauteuse à feu moyen-vif et saisir le poulet 5 à 7 minutes par côté, jusqu'à 74 °C (165 °F) au centre. Réserver sur une assiette.",
+        "minuterie": 720
+      },
+      {
+        "titre": "Oignon, ail et vin",
+        "texte": "Ajouter le reste de l'huile et faire revenir l'oignon 2 à 3 minutes, puis l'ail 30 secondes. Verser le vin et laisser réduire de moitié en grattant le fond.",
+        "minuterie": 180
+      },
+      {
+        "titre": "Champignons",
+        "texte": "Ajouter les champignons et cuire 3 à 4 minutes, jusqu'à ce qu'ils soient dorés.",
+        "minuterie": 210
+      },
+      {
+        "titre": "Cuire les pâtes dans la sauce",
+        "texte": "Ajouter le bouillon et 250 ml (1 tasse) de crème, porter à frémissement, puis ajouter les pâtes. Cuire à feu moyen-doux en remuant souvent, jusqu'à ce que les pâtes soient al dente et que la sauce ait épaissi (environ 12 à 15 minutes).",
+        "minuterie": 780
+      },
+      {
+        "titre": "Parmesan",
+        "texte": "Retirer du feu et incorporer le parmesan. Ajouter le reste de la crème si la sauce est trop épaisse. Goûter et rectifier l'assaisonnement."
+      },
+      {
+        "titre": "Servir",
+        "texte": "Trancher le poulet, le remettre dans la casserole et garnir de persil."
+      }
+    ],
+    "astuces": [
+      "Se garde jusqu'à 4 jours au frigo. Réchauffer doucement avec un peu de lait, de bouillon ou de crème.",
+      "Ne se congèle pas bien : la sauce peut se séparer.",
+      "Râper le parmesan soi-même : le parmesan déjà râpé contient des agents anti-agglomérants qui le font grumeler dans la sauce."
+    ]
   }
 ];
