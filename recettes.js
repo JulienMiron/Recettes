@@ -5366,5 +5366,140 @@ window.RECETTES = [
       "Ne se congèle pas bien : la sauce peut se séparer.",
       "Râper le parmesan soi-même : le parmesan déjà râpé contient des agents anti-agglomérants qui le font grumeler dans la sauce."
     ]
+  },
+  {
+    "id": "filet-porc-poireaux-creme-moutarde",
+    "titre": "Filet de porc, poireaux fondants à la crème et à la moutarde",
+    "description": "Filets de porc saisis puis rôtis au four, servis sur des poireaux fondus au beurre, au vin blanc, à la crème et aux deux moutardes.",
+    "categorie": "Plats principaux",
+    "etiquettes": [
+      "Porc",
+      "Poireaux",
+      "Une seule poêle"
+    ],
+    "portions": 4,
+    "unitePortion": "portions",
+    "tempsActif": "30 min",
+    "tempsTotal": "≈ 50 min",
+    "ajoutee": "2026-12-06",
+    "ingredients": [
+      {
+        "nom": "filets de porc, membrane retirée",
+        "quantite": 2,
+        "unite": "",
+        "note": "environ 400 g chacun"
+      },
+      {
+        "nom": "sel",
+        "quantite": 6,
+        "unite": "g",
+        "equivalent": "1 c. à thé"
+      },
+      {
+        "nom": "poivre noir moulu",
+        "quantite": 1,
+        "unite": "g",
+        "equivalent": "½ c. à thé"
+      },
+      {
+        "nom": "huile d'olive ou de canola",
+        "quantite": 15,
+        "unite": "ml",
+        "equivalent": "1 c. à soupe"
+      },
+      {
+        "nom": "beurre",
+        "quantite": 30,
+        "unite": "g",
+        "equivalent": "2 c. à soupe"
+      },
+      {
+        "nom": "poireaux, blanc et vert pâle, émincés et bien rincés",
+        "quantite": 2,
+        "unite": ""
+      },
+      {
+        "nom": "gousses d'ail hachées",
+        "quantite": 2,
+        "unite": ""
+      },
+      {
+        "nom": "thym séché",
+        "quantite": 0.5,
+        "unite": "g",
+        "equivalent": "½ c. à thé",
+        "note": "ou 3 branches de thym frais"
+      },
+      {
+        "nom": "vin blanc sec",
+        "quantite": 125,
+        "unite": "ml",
+        "equivalent": "½ tasse"
+      },
+      {
+        "nom": "bouillon de poulet",
+        "quantite": 125,
+        "unite": "ml",
+        "equivalent": "½ tasse"
+      },
+      {
+        "nom": "crème à cuisson 35 %",
+        "quantite": 125,
+        "unite": "ml",
+        "equivalent": "½ tasse"
+      },
+      {
+        "nom": "moutarde de Dijon",
+        "quantite": 15,
+        "unite": "ml",
+        "equivalent": "1 c. à soupe"
+      },
+      {
+        "nom": "moutarde à l'ancienne",
+        "quantite": 15,
+        "unite": "ml",
+        "equivalent": "1 c. à soupe"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Préparer",
+        "texte": "Préchauffer le four à 200 °C (400 °F). Sortir le porc du frigo 20 minutes avant, l'éponger et l'assaisonner de sel et de poivre."
+      },
+      {
+        "titre": "Saisir le porc",
+        "texte": "Dans une grande poêle allant au four, chauffer l'huile à feu moyen-vif et dorer les filets sur toutes les faces, environ 5 minutes.",
+        "minuterie": 300
+      },
+      {
+        "titre": "Rôtir",
+        "texte": "Mettre la poêle au four 12 à 15 minutes, jusqu'à ce qu'un thermomètre indique 63 °C (145 °F) au centre. Déposer sur une planche, couvrir de papier d'aluminium sans serrer et laisser reposer 10 minutes.",
+        "minuterie": 780
+      },
+      {
+        "titre": "Fondre les poireaux",
+        "texte": "Pendant ce temps, remettre la poêle sur le feu moyen (attention, la poignée est brûlante). Ajouter le beurre, les poireaux et une pincée de sel, et cuire 8 à 10 minutes en remuant, jusqu'à ce que les poireaux soient tendres et fondants, sans les colorer.",
+        "minuterie": 540
+      },
+      {
+        "titre": "Ail et vin",
+        "texte": "Ajouter l'ail et le thym, cuire 30 secondes, puis verser le vin et laisser réduire de moitié en grattant le fond, environ 2 minutes.",
+        "minuterie": 120
+      },
+      {
+        "titre": "Sauce",
+        "texte": "Ajouter le bouillon, la crème et les deux moutardes. Laisser mijoter 3 à 4 minutes, jusqu'à ce que la sauce nappe la cuillère. Ajouter le jus de repos du porc et rectifier l'assaisonnement.",
+        "minuterie": 210
+      },
+      {
+        "titre": "Servir",
+        "texte": "Trancher le porc en médaillons d'environ 2 cm et le servir sur les poireaux à la crème."
+      }
+    ],
+    "astuces": [
+      "Le filet de porc sèche vite : le thermomètre fait toute la différence. À 63 °C suivi de 10 minutes de repos, il reste légèrement rosé et juteux (recommandation américaine, USDA). Santé Canada recommande plutôt 71 °C : la viande sera alors entièrement cuite, mais un peu moins juteuse.",
+      "Pour nettoyer les poireaux, les couper en deux sur la longueur et les rincer entre les feuilles, où le sable se cache.",
+      "Accompagnements : pommes de terre grelots rôties, purée ou riz."
+    ]
   }
 ];
