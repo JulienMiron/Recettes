@@ -5652,5 +5652,448 @@ window.RECETTES = [
       "Un poivron rouge et un jaune donnent un plat plus coloré ; une pincée de paprika fumé dans la sauce va très bien avec les poivrons.",
       "Accompagnements : pommes de terre grelots rôties, purée, riz ou pâtes larges."
     ]
+  },
+  {
+    "id": "sauces-a-fondue",
+    "titre": "Sauces à fondue",
+    "description": "Quatorze sauces rapides pour la fondue chinoise, à base de mayonnaise, de crème sure ou d'inspiration asiatique. En choisir 3 ou 4.",
+    "categorie": "Sauces",
+    "etiquettes": [
+      "Fondue chinoise",
+      "Sans cuisson",
+      "Rapide",
+      "Préparer d'avance"
+    ],
+    "portions": 4,
+    "unitePortion": "portions",
+    "tempsActif": "≈ 5 min par sauce",
+    "tempsTotal": "≈ 1 h 15 avec le repos",
+    "ajoutee": "2026-12-16",
+    "ingredients": [
+      {
+        "nom": "SAUCE CARI"
+      },
+      {
+        "nom": "mayonnaise",
+        "quantite": 125,
+        "unite": "ml",
+        "equivalent": "½ tasse"
+      },
+      {
+        "nom": "poudre de cari",
+        "quantite": 4,
+        "unite": "g",
+        "equivalent": "2 c. à thé"
+      },
+      {
+        "nom": "miel",
+        "quantite": 15,
+        "unite": "ml",
+        "equivalent": "1 c. à soupe"
+      },
+      {
+        "nom": "jus de citron",
+        "quantite": 5,
+        "unite": "ml",
+        "equivalent": "1 c. à thé"
+      },
+      {
+        "nom": "SAUCE AIL"
+      },
+      {
+        "nom": "mayonnaise",
+        "quantite": 125,
+        "unite": "ml",
+        "equivalent": "½ tasse"
+      },
+      {
+        "nom": "crème sure",
+        "quantite": 30,
+        "unite": "ml",
+        "equivalent": "2 c. à soupe"
+      },
+      {
+        "nom": "gousses d'ail râpées",
+        "quantite": 2,
+        "unite": ""
+      },
+      {
+        "nom": "jus de citron",
+        "quantite": 5,
+        "unite": "ml",
+        "equivalent": "1 c. à thé"
+      },
+      {
+        "nom": "persil haché, au goût"
+      },
+      {
+        "nom": "SAUCE SRIRACHA-LIME"
+      },
+      {
+        "nom": "mayonnaise",
+        "quantite": 125,
+        "unite": "ml",
+        "equivalent": "½ tasse"
+      },
+      {
+        "nom": "sriracha",
+        "quantite": 20,
+        "unite": "ml",
+        "equivalent": "4 c. à thé"
+      },
+      {
+        "nom": "jus de lime",
+        "quantite": 10,
+        "unite": "ml",
+        "equivalent": "2 c. à thé"
+      },
+      {
+        "nom": "SAUCE COCKTAIL"
+      },
+      {
+        "nom": "mayonnaise",
+        "quantite": 125,
+        "unite": "ml",
+        "equivalent": "½ tasse"
+      },
+      {
+        "nom": "ketchup",
+        "quantite": 45,
+        "unite": "ml",
+        "equivalent": "3 c. à soupe"
+      },
+      {
+        "nom": "raifort préparé",
+        "quantite": 10,
+        "unite": "ml",
+        "equivalent": "2 c. à thé"
+      },
+      {
+        "nom": "un trait de sauce Worcestershire"
+      },
+      {
+        "nom": "SAUCE TARTARE"
+      },
+      {
+        "nom": "mayonnaise",
+        "quantite": 125,
+        "unite": "ml",
+        "equivalent": "½ tasse"
+      },
+      {
+        "nom": "cornichons hachés",
+        "quantite": 30,
+        "unite": "ml",
+        "equivalent": "2 c. à soupe"
+      },
+      {
+        "nom": "câpres hachées",
+        "quantite": 15,
+        "unite": "ml",
+        "equivalent": "1 c. à soupe"
+      },
+      {
+        "nom": "moutarde de Dijon",
+        "quantite": 5,
+        "unite": "ml",
+        "equivalent": "1 c. à thé"
+      },
+      {
+        "nom": "aneth haché, au goût"
+      },
+      {
+        "nom": "SAUCE BBQ FUMÉE"
+      },
+      {
+        "nom": "mayonnaise",
+        "quantite": 125,
+        "unite": "ml",
+        "equivalent": "½ tasse"
+      },
+      {
+        "nom": "sauce BBQ",
+        "quantite": 45,
+        "unite": "ml",
+        "equivalent": "3 c. à soupe"
+      },
+      {
+        "nom": "paprika fumé",
+        "quantite": 1,
+        "unite": "g",
+        "equivalent": "½ c. à thé"
+      },
+      {
+        "nom": "SAUCE MIEL ET DIJON"
+      },
+      {
+        "nom": "crème sure ou yogourt nature",
+        "quantite": 125,
+        "unite": "ml",
+        "equivalent": "½ tasse"
+      },
+      {
+        "nom": "moutarde de Dijon",
+        "quantite": 30,
+        "unite": "ml",
+        "equivalent": "2 c. à soupe"
+      },
+      {
+        "nom": "miel",
+        "quantite": 20,
+        "unite": "ml",
+        "equivalent": "4 c. à thé"
+      },
+      {
+        "nom": "SAUCE RAIFORT"
+      },
+      {
+        "nom": "crème sure ou yogourt nature",
+        "quantite": 125,
+        "unite": "ml",
+        "equivalent": "½ tasse"
+      },
+      {
+        "nom": "raifort préparé",
+        "quantite": 20,
+        "unite": "ml",
+        "equivalent": "4 c. à thé"
+      },
+      {
+        "nom": "jus de citron",
+        "quantite": 5,
+        "unite": "ml",
+        "equivalent": "1 c. à thé"
+      },
+      {
+        "nom": "ciboulette ciselée, au goût"
+      },
+      {
+        "nom": "SAUCE FROMAGE BLEU"
+      },
+      {
+        "nom": "crème sure ou yogourt nature",
+        "quantite": 125,
+        "unite": "ml",
+        "equivalent": "½ tasse"
+      },
+      {
+        "nom": "fromage bleu émietté",
+        "quantite": 60,
+        "unite": "g"
+      },
+      {
+        "nom": "poivre, au goût"
+      },
+      {
+        "nom": "SAUCE CONCOMBRE ET ANETH"
+      },
+      {
+        "nom": "crème sure ou yogourt nature",
+        "quantite": 125,
+        "unite": "ml",
+        "equivalent": "½ tasse"
+      },
+      {
+        "nom": "concombre râpé et bien essoré",
+        "quantite": 60,
+        "unite": "ml",
+        "equivalent": "¼ tasse"
+      },
+      {
+        "nom": "aneth haché, au goût"
+      },
+      {
+        "nom": "gousse d'ail râpée",
+        "quantite": 0.5,
+        "unite": ""
+      },
+      {
+        "nom": "SAUCE ARACHIDE"
+      },
+      {
+        "nom": "beurre d'arachide",
+        "quantite": 85,
+        "unite": "g",
+        "equivalent": "⅓ tasse"
+      },
+      {
+        "nom": "sauce soya",
+        "quantite": 30,
+        "unite": "ml",
+        "equivalent": "2 c. à soupe"
+      },
+      {
+        "nom": "jus de lime",
+        "quantite": 15,
+        "unite": "ml",
+        "equivalent": "1 c. à soupe"
+      },
+      {
+        "nom": "miel",
+        "quantite": 15,
+        "unite": "ml",
+        "equivalent": "1 c. à soupe"
+      },
+      {
+        "nom": "eau chaude, pour délayer"
+      },
+      {
+        "nom": "SAUCE SÉSAME"
+      },
+      {
+        "nom": "tahini",
+        "quantite": 60,
+        "unite": "g",
+        "equivalent": "¼ tasse"
+      },
+      {
+        "nom": "sauce soya",
+        "quantite": 30,
+        "unite": "ml",
+        "equivalent": "2 c. à soupe"
+      },
+      {
+        "nom": "vinaigre de riz",
+        "quantite": 15,
+        "unite": "ml",
+        "equivalent": "1 c. à soupe"
+      },
+      {
+        "nom": "huile de sésame grillé",
+        "quantite": 5,
+        "unite": "ml",
+        "equivalent": "1 c. à thé"
+      },
+      {
+        "nom": "eau, pour délayer"
+      },
+      {
+        "nom": "SAUCE SOYA-GINGEMBRE"
+      },
+      {
+        "nom": "sauce soya",
+        "quantite": 80,
+        "unite": "ml",
+        "equivalent": "⅓ tasse"
+      },
+      {
+        "nom": "vinaigre de riz",
+        "quantite": 30,
+        "unite": "ml",
+        "equivalent": "2 c. à soupe"
+      },
+      {
+        "nom": "cassonade",
+        "quantite": 13,
+        "unite": "g",
+        "equivalent": "1 c. à soupe"
+      },
+      {
+        "nom": "gingembre frais râpé",
+        "quantite": 10,
+        "unite": "ml",
+        "equivalent": "2 c. à thé"
+      },
+      {
+        "nom": "oignon vert émincé",
+        "quantite": 1,
+        "unite": ""
+      },
+      {
+        "nom": "SAUCE HOISIN-ORANGE"
+      },
+      {
+        "nom": "sauce hoisin",
+        "quantite": 80,
+        "unite": "ml",
+        "equivalent": "⅓ tasse"
+      },
+      {
+        "nom": "jus d'orange",
+        "quantite": 45,
+        "unite": "ml",
+        "equivalent": "3 c. à soupe"
+      },
+      {
+        "nom": "huile de sésame grillé",
+        "quantite": 5,
+        "unite": "ml",
+        "equivalent": "1 c. à thé"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Choisir les sauces",
+        "texte": "Choisir 3 ou 4 sauces pour 4 personnes. Chaque sauce se prépare séparément, dans son propre bol."
+      },
+      {
+        "titre": "Sauce cari",
+        "texte": "Mélanger la mayonnaise, le cari, le miel et le jus de citron."
+      },
+      {
+        "titre": "Sauce ail",
+        "texte": "Mélanger la mayonnaise, la crème sure, l'ail, le jus de citron et le persil."
+      },
+      {
+        "titre": "Sauce sriracha-lime",
+        "texte": "Mélanger la mayonnaise, la sriracha et le jus de lime."
+      },
+      {
+        "titre": "Sauce cocktail",
+        "texte": "Mélanger la mayonnaise, le ketchup, le raifort et la sauce Worcestershire."
+      },
+      {
+        "titre": "Sauce tartare",
+        "texte": "Mélanger la mayonnaise, les cornichons, les câpres, la moutarde et l'aneth."
+      },
+      {
+        "titre": "Sauce BBQ fumée",
+        "texte": "Mélanger la mayonnaise, la sauce BBQ et le paprika fumé."
+      },
+      {
+        "titre": "Sauce miel et Dijon",
+        "texte": "Mélanger la crème sure, la moutarde et le miel."
+      },
+      {
+        "titre": "Sauce raifort",
+        "texte": "Mélanger la crème sure, le raifort, le jus de citron et la ciboulette."
+      },
+      {
+        "titre": "Sauce fromage bleu",
+        "texte": "Écraser le fromage bleu dans la crème sure, puis poivrer."
+      },
+      {
+        "titre": "Sauce concombre et aneth",
+        "texte": "Bien essorer le concombre râpé, puis le mélanger avec la crème sure, l'aneth et l'ail."
+      },
+      {
+        "titre": "Sauce arachide",
+        "texte": "Fouetter le beurre d'arachide, la sauce soya, le jus de lime et le miel, puis délayer avec un peu d'eau chaude jusqu'à la consistance voulue."
+      },
+      {
+        "titre": "Sauce sésame",
+        "texte": "Fouetter le tahini, la sauce soya, le vinaigre de riz et l'huile de sésame, puis délayer avec un peu d'eau."
+      },
+      {
+        "titre": "Sauce soya-gingembre",
+        "texte": "Mélanger la sauce soya, le vinaigre de riz, la cassonade et le gingembre jusqu'à ce que la cassonade soit dissoute, puis ajouter l'oignon vert."
+      },
+      {
+        "titre": "Sauce hoisin-orange",
+        "texte": "Mélanger la sauce hoisin, le jus d'orange et l'huile de sésame."
+      },
+      {
+        "titre": "Réfrigérer",
+        "texte": "Couvrir et réfrigérer 1 heure pour que les saveurs se développent.",
+        "minuterie": 3600
+      }
+    ],
+    "astuces": [
+      "Chaque sauce donne environ 150 à 180 ml, pour 4 personnes avec 3 ou 4 sauces au choix.",
+      "Pour un bon équilibre : cari, ail, raifort et arachide.",
+      "Avec le bœuf : raifort, fromage bleu, ail.",
+      "Avec le poulet : cari, miel et Dijon, arachide.",
+      "Avec les crevettes et le poisson : cocktail, tartare, sriracha-lime."
+    ]
   }
 ];
