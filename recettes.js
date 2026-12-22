@@ -6095,5 +6095,159 @@ window.RECETTES = [
       "Avec le poulet : cari, miel et Dijon, arachide.",
       "Avec les crevettes et le poisson : cocktail, tartare, sriracha-lime."
     ]
+  },
+  {
+    "id": "tofu-general-tao",
+    "titre": "Tofu général Tao",
+    "description": "Cubes de tofu croustillants enrobés d'une sauce général Tao collante, sucrée, aigre et légèrement piquante.",
+    "categorie": "Plats principaux",
+    "etiquettes": [
+      "Tofu",
+      "Végétarien",
+      "Air fryer"
+    ],
+    "portions": 4,
+    "unitePortion": "portions",
+    "tempsActif": "30 min",
+    "tempsTotal": "≈ 45 min",
+    "ajoutee": "2026-12-22",
+    "ingredients": [
+      {
+        "nom": "tofu extra-ferme",
+        "quantite": 450,
+        "unite": "g"
+      },
+      {
+        "nom": "fécule de maïs, pour enrober",
+        "quantite": 30,
+        "unite": "g",
+        "equivalent": "¼ tasse"
+      },
+      {
+        "nom": "sel",
+        "quantite": 1,
+        "unite": "g",
+        "equivalent": "¼ c. à thé"
+      },
+      {
+        "nom": "huile neutre, pour la cuisson",
+        "quantite": 45,
+        "unite": "ml",
+        "equivalent": "3 c. à soupe"
+      },
+      {
+        "nom": "bouillon de légumes ou eau",
+        "quantite": 125,
+        "unite": "ml",
+        "equivalent": "½ tasse"
+      },
+      {
+        "nom": "sauce soya",
+        "quantite": 45,
+        "unite": "ml",
+        "equivalent": "3 c. à soupe"
+      },
+      {
+        "nom": "vinaigre de riz",
+        "quantite": 30,
+        "unite": "ml",
+        "equivalent": "2 c. à soupe"
+      },
+      {
+        "nom": "cassonade",
+        "quantite": 50,
+        "unite": "g",
+        "equivalent": "¼ tasse tassée"
+      },
+      {
+        "nom": "sauce hoisin",
+        "quantite": 15,
+        "unite": "ml",
+        "equivalent": "1 c. à soupe"
+      },
+      {
+        "nom": "fécule de maïs, pour la sauce",
+        "quantite": 8,
+        "unite": "g",
+        "equivalent": "1 c. à soupe"
+      },
+      {
+        "nom": "huile de sésame grillé",
+        "quantite": 5,
+        "unite": "ml",
+        "equivalent": "1 c. à thé"
+      },
+      {
+        "nom": "gousses d'ail hachées",
+        "quantite": 3,
+        "unite": ""
+      },
+      {
+        "nom": "gingembre frais râpé",
+        "quantite": 15,
+        "unite": "ml",
+        "equivalent": "1 c. à soupe"
+      },
+      {
+        "nom": "piments séchés entiers ou flocons de piment",
+        "quantite": 4,
+        "unite": "",
+        "note": "ou ½ c. à thé de flocons, au goût"
+      },
+      {
+        "nom": "oignons verts émincés",
+        "quantite": 2,
+        "unite": ""
+      },
+      {
+        "nom": "graines de sésame",
+        "quantite": 9,
+        "unite": "g",
+        "equivalent": "1 c. à soupe"
+      },
+      {
+        "nom": "riz et brocoli vapeur, pour servir"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Presser le tofu",
+        "texte": "Envelopper le tofu dans un linge propre et le presser sous une poêle lourde 15 minutes pour retirer l'eau.",
+        "minuterie": 900
+      },
+      {
+        "titre": "Faire la sauce",
+        "texte": "Pendant ce temps, fouetter le bouillon, la sauce soya, le vinaigre, la cassonade, la sauce hoisin, la fécule (1 c. à soupe) et l'huile de sésame. Réserver."
+      },
+      {
+        "titre": "Enrober le tofu",
+        "texte": "Couper le tofu en cubes de 2 cm. Dans un bol, les enrober de fécule (¼ tasse) et de sel, en secouant l'excédent."
+      },
+      {
+        "titre": "Dorer le tofu",
+        "texte": "Chauffer l'huile dans une grande poêle antiadhésive à feu moyen-vif. Dorer le tofu en une seule couche, 10 à 12 minutes en le retournant, jusqu'à ce qu'il soit croustillant de tous les côtés. Réserver sur une assiette.",
+        "minuterie": 660
+      },
+      {
+        "titre": "Aromates",
+        "texte": "Baisser à feu moyen. Dans la même poêle (ajouter un filet d'huile au besoin), faire revenir l'ail, le gingembre et les piments 30 secondes, sans les brûler.",
+        "minuterie": 30
+      },
+      {
+        "titre": "Épaissir la sauce",
+        "texte": "Fouetter de nouveau la sauce (la fécule se dépose), la verser dans la poêle et laisser mijoter 1 à 2 minutes en remuant, jusqu'à ce qu'elle soit épaisse et brillante.",
+        "minuterie": 90
+      },
+      {
+        "titre": "Enrober et servir",
+        "texte": "Remettre le tofu et mélanger juste assez pour l'enrober, puis servir aussitôt sur du riz, avec du brocoli, et garnir d'oignons verts et de graines de sésame."
+      }
+    ],
+    "astuces": [
+      "Au air fryer (plus croustillant, moins d'huile) : enrober le tofu de fécule et de 1 c. à soupe d'huile, cuire à 200 °C (400 °F) 12 à 15 minutes en secouant à mi-cuisson, puis l'ajouter à la sauce.",
+      "Enrober le tofu de sauce juste avant de servir : il ramollit s'il y attend.",
+      "Les piments séchés entiers parfument sans trop piquer ; pour plus de piquant, les casser en deux ou ajouter un peu de sriracha à la sauce.",
+      "Pour une texture plus dense et plus « viandeuse », congeler le tofu dans son emballage, le décongeler, puis le presser : il absorbe mieux la sauce."
+    ]
   }
 ];
