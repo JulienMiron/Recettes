@@ -6249,5 +6249,106 @@ window.RECETTES = [
       "Les piments séchés entiers parfument sans trop piquer ; pour plus de piquant, les casser en deux ou ajouter un peu de sriracha à la sauce.",
       "Pour une texture plus dense et plus « viandeuse », congeler le tofu dans son emballage, le décongeler, puis le presser : il absorbe mieux la sauce."
     ]
+  },
+  {
+    "id": "pate-pizza-12-patons",
+    "titre": "Pâte à pizza pour 12 pâtons (24 h ou 12 h)",
+    "description": "Grosse recette de pâte au batteur, à préparer la veille ou le matin même : la version 24 h a plus de goût, la version 12 h se mange le soir.",
+    "categorie": "Pâtes à pizza",
+    "etiquettes": [
+      "Batteur sur socle",
+      "Préparer la veille",
+      "Le jour même"
+    ],
+    "portions": 12,
+    "unitePortion": "pâtons de 200 g",
+    "tempsActif": "30 min",
+    "tempsTotal": "24 h ou 12 h",
+    "ajoutee": "2026-12-31",
+    "ingredients": [
+      {
+        "nom": "eau",
+        "quantite": 900,
+        "unite": "g",
+        "note": "tiède pour la version 12 h"
+      },
+      {
+        "nom": "farine",
+        "quantite": 1440,
+        "unite": "g",
+        "equivalent": "≈ 11 ½ tasses"
+      },
+      {
+        "nom": "huile",
+        "quantite": 90,
+        "unite": "g",
+        "equivalent": "≈ 100 ml"
+      },
+      {
+        "nom": "sel",
+        "quantite": 20,
+        "unite": "g",
+        "equivalent": "≈ 3 ⅓ c. à thé de sel de table"
+      },
+      {
+        "nom": "sucre",
+        "quantite": 50,
+        "unite": "g",
+        "equivalent": "≈ ¼ tasse"
+      },
+      {
+        "nom": "levure",
+        "quantite": 15,
+        "unite": "g",
+        "equivalent": "≈ 5 c. à thé de levure sèche"
+      }
+    ],
+    "etapes": [
+      {
+        "titre": "Mélanger",
+        "texte": "24 h à l'avance (ou 12 h, selon la version), mélanger tous les ingrédients 8 minutes à vitesse minimum (Stir) avec un crochet en S.",
+        "minuterie": 480
+      },
+      {
+        "titre": "Version 12 h : lancer la levée",
+        "texte": "Couvrir et laisser 1 heure à température pièce avant le frigo. Sauter cette étape pour la version 24 h.",
+        "minuterie": 3600
+      },
+      {
+        "titre": "Version 24 h : frigo",
+        "texte": "Couvrir et laisser reposer la pâte au moins 12 heures au frigo, jusqu'à 8 h avant l'utilisation.",
+        "minuterie": 43200
+      },
+      {
+        "titre": "Version 12 h : frigo",
+        "texte": "Laisser la pâte couverte au frigo environ 6 h 30, jusqu'à 4 h avant l'utilisation.",
+        "minuterie": 23400
+      },
+      {
+        "titre": "Diviser et bouler",
+        "texte": "Séparer la pâte en pâtons de 200 g ou 250 g, leur donner une belle forme et les poser dans la boîte avec de la farine."
+      },
+      {
+        "titre": "Version 24 h : température pièce",
+        "texte": "Couvrir et garder les pâtons 8 heures à température pièce.",
+        "minuterie": 28800
+      },
+      {
+        "titre": "Version 12 h : température pièce",
+        "texte": "Couvrir et garder les pâtons 4 heures à température pièce.",
+        "minuterie": 14400
+      },
+      {
+        "titre": "Étirer",
+        "texte": "Juste avant l'utilisation, écraser avec le bout des doigts et étirer sans rouleau."
+      }
+    ],
+    "astuces": [
+      "Horaire de la version 12 h pour manger à 19 h 30 : mélanger à 7 h 45, frigo à 9 h, diviser à 15 h 30, étirer à 19 h 30.",
+      "Pour 18 pâtons de 200 g : 1350 g d'eau, 2160 g de farine, 135 g d'huile, 30 g de sel, 75 g de sucre et 22,5 g de levure.",
+      "Si les pâtons doublent avant l'heure, les remettre au frigo et les ressortir 30 à 45 minutes avant de les étirer.",
+      "Si la pâte se rétracte, la laisser reposer 10 à 15 minutes et recommencer.",
+      "Avec de la levure fraîche dans la version 12 h, laisser la pâte 2 h à température pièce avant le frigo plutôt que 1 h."
+    ]
   }
 ];
