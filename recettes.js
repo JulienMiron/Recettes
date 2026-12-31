@@ -6297,10 +6297,11 @@ window.RECETTES = [
         "equivalent": "≈ ¼ tasse"
       },
       {
-        "nom": "levure",
-        "quantite": 15,
+        "nom": "levure instantanée",
+        "quantite": 7,
         "unite": "g",
-        "equivalent": "≈ 5 c. à thé de levure sèche"
+        "equivalent": "≈ 2 ¼ c. à thé, 1 sachet",
+        "note": "pour la version 12 h ; 5 g (≈ 1 ⅔ c. à thé) pour la version 24 h"
       }
     ],
     "etapes": [
@@ -6345,10 +6346,10 @@ window.RECETTES = [
     ],
     "astuces": [
       "Horaire de la version 12 h pour manger à 19 h 30 : mélanger à 7 h 45, frigo à 9 h, diviser à 15 h 30, étirer à 19 h 30.",
-      "Pour 18 pâtons de 200 g : 1350 g d'eau, 2160 g de farine, 135 g d'huile, 30 g de sel, 75 g de sucre et 22,5 g de levure.",
+      "Pour 18 pâtons de 200 g : 1350 g d'eau, 2160 g de farine, 135 g d'huile, 30 g de sel, 75 g de sucre et 10,5 g de levure instantanée (7,5 g pour la version 24 h).",
       "Si les pâtons doublent avant l'heure, les remettre au frigo et les ressortir 30 à 45 minutes avant de les étirer.",
       "Si la pâte se rétracte, la laisser reposer 10 à 15 minutes et recommencer.",
-      "Avec de la levure fraîche dans la version 12 h, laisser la pâte 2 h à température pièce avant le frigo plutôt que 1 h."
+      "La recette d'origine indique 15 g de levure sans préciser le type, probablement de la levure fraîche. Les quantités ont été converties pour de la levure instantanée. Avec 15 g de levure fraîche dans la version 12 h, laisser la pâte 2 h à température pièce avant le frigo plutôt que 1 h."
     ]
   }
 ];
